@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <title>Bloom Cosmetics</title>
+    <link href="style/default.css" type="text/css" rel="stylesheet">
+    <script src="script/js.js" type="text/javascript"></script>
+</head>
+<body>
+    <div class="top-flash-banner">
+        <div class="banner-track">
+            <span>⚡ GIỜ VÀNG FLASH SALE - GIẢM ĐẾN 50% TẤT CẢ SẢN PHẨM ⚡</span>
+            <span>🔥 MIỄN PHÍ VẬN CHUYỂN CHO ĐƠN HÀNG TỪ 299K 🔥</span>
+            <span>⚡ GIỜ VÀNG FLASH SALE - GIẢM ĐẾN 50% TẤT CẢ SẢN PHẨM ⚡</span>
+            <span>🔥 MIỄN PHÍ VẬN CHUYỂN CHO ĐƠN HÀNG TỪ 299K 🔥</span>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1 id="logo-text">Bloom Cosmetics</h1>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="#" id="nav-all-products">Tất Cả</a></li>
+                <li><a href="#" data-product="lipstick" class="nav-item">Son Môi</a></li>
+                <li><a href="#" data-product="sunscreen" class="nav-item">Kem Chống Nắng</a></li>
+                <li><a href="#" data-product="serum" class="nav-item">Serum</a></li>
+                <li><a href="#" id="nav-flash-deal" style="color: #ff4757; font-weight: bold;">⚡ Flash Deal</a></li>
+                <li><a href="#" id="nav-policy">Bảo Hành & CSKH</a></li>
+            </ul>
+
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Tìm kiếm sản phẩm...">
+                <span class="search-icon" id="search-btn">🔍</span>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="btn-account" id="btn-goto-account">Tài Khoản</button>
+                <button class="cart-status" id="btn-open-cart">🛒 Giỏ hàng: <span id="cartCount">0</span></button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>Đánh Thức Vẻ Đẹp Tự Nhiên</h2>
+        <p>Khám phá bộ sưu tập mỹ phẩm chính hãng, an toàn và rạng rỡ cho làn da của bạn.</p>
+        <button id="hero-shop-btn">Mua Sắm Ngay</button>
+    </section>
+
+    <main class="container">
+        
+        <section id="flash-deal-section" class="flash-deal-container">
+            <div class="deal-header">
+                <h2>⚡ GIỜ VÀNG FLASH DEAL ⚡</h2>
+                <div class="countdown-timer">
+                    Kết thúc sau: <span id="timer">02:00:00</span>
+                </div>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card deal-card" id="deal-1" data-name="mặt nạ tràm trà giảm mụn tea tree">
+                    <div class="badge-discount">-50%</div>
+                    <div class="product-img">
+                        <img src="image/tdb.jpg" alt="Mặt Nạ Tràm Trà Giảm Mụn Tea Tree">
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <div class="product-name">Tinh dầu bưởi </div>
+                            <div class="product-desc">Dập tắt các nốt mụn sưng viêm cấp tốc, làm dịu da và kiểm soát bã nhờn hiệu quả.</div>
+                        </div>
+                        <div>
+                            <div class="product-price-container">
+                                <span class="old-price">60.000 đ</span>
+                                <span class="product-price" data-price="30000">30.000 đ</span>
+                            </div>
+                            <button class="btn-add">Săn Ngay</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card" id="cleanser" data-name="sữa rửa mặt tạo bọt trà xanh">
+                    <div class="product-img">
+                        <img src="images/sua-rua-mat.jpg" alt="Sữa Rửa Mặt Tạo Bọt Trà Xanh">
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <div class="product-name">Sữa Rửa Mặt Tạo Bọt Trà Xanh</div>
+                            <div class="product-desc">Lớp bọt mịn màng len lỏi làm sạch sâu bụi bẩn mà vẫn giữ lại màng ẩm tự nhiên cho da.</div>
+                        </div>
+                        <div>
+                            <div class="product-price" data-price="180000">180.000 đ</div>
+                            <button class="btn-add">Thêm vào giỏ</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" id="remover" data-name="nước tẩy trang dịu nhẹ micellar">
+                    <div class="product-img">
+                        <img src="images/nuoc-tay-trang.jpg" alt="Nước Tẩy Trang Dịu Nhẹ Micellar">
+                    </div>
+                    <div class="product-info">
+                        <div>
+                            <div class="product-name">Nước Tẩy Trang Dịu Nhẹ Micellar</div>
+                            <div class="product-desc">Đánh bay mọi lớp trang điểm cứng đầu và bụi mịn PM2.5 mà không cần rửa lại với nước.</div>
+                        </div>
+                        <div>
+                            <div class="product-price" data-price="240000">240.000 đ</div>
+                            <button class="btn-add">Thêm vào giỏ</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cosmetics-section">
+            <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+            
+            <div class="category-filter-container">
+                <button class="filter-btn active" data-filter="all">✨ Tất Cả</button>
+                <button class="filter-btn" data-filter="skincare">💆 Chăm Sóc Da Mặt</button>
+                <button class="filter-btn" data-filter="cleansing">🧼 Làm Sạch Da</button>
+                <button class="filter-btn" data-filter="bodycare">🧴 Chăm Sóc Cơ Thể</button>
+                <button class="filter-btn" data-filter="haircare">💇 Chăm Sóc Tóc</button>
+            </div>
+            
+            <div id="dynamic-products-grid" class="products-grid"></div>
+            
+            <div id="no-products-msg" style="display: none; text-align: center; padding: 20px; color: #888;">
+                Không tìm thấy sản phẩm phù hợp.
+            </div>
+
+            <section id="reviews-section" style="margin-top: 50px; margin-bottom: 50px;">
+                <h2 class="section-title" style="text-align: center; margin-bottom: 30px;">💬 Khách Hàng Nói Gì Về Bloom?</h2>
+                <div class="reviews-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+                    
+                    <div class="review-card" style="background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border-left: 4px solid #ff4757;">
+                        <div style="color: #ffb81c; margin-bottom: 10px;">⭐⭐⭐⭐⭐</div>
+                        <p style="font-style: italic; color: #555;">"Sữa rửa mặt trà xanh dùng thích lắm luôn, bọt mịn mà rửa xong da không hề bị khô căng. Mình mua online giao hàng siêu nhanh, tầm 2 ngày là nhận được rồi!"</p>
+                        <h4 style="margin-top: 15px; margin-bottom: 2px;">Minh Thư</h4>
+                        <small style="color: #888;">🟢 Mua hàng Online</small>
+                    </div>
+
+                    <div class="review-card" style="background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border-left: 4px solid #ff4757;">
+                        <div style="color: #ffb81c; margin-bottom: 10px;">⭐⭐⭐⭐⭐</div>
+                        <p style="font-style: italic; color: #555;">"Đến trực tiếp cửa hàng ở Vũng Tàu được chị Ngân chủ shop soi da và tư vấn siêu nhiệt tình luôn. Serum B5 phục hồi da đỉnh thực sự, da bớt đỏ hẳn."</p>
+                        <h4 style="margin-top: 15px; margin-bottom: 2px;">Hoàng Bách</h4>
+                        <small style="color: #2ed573;">🏠 Mua tại cửa hàng</small>
+                    </div>
+
+                    <div class="review-card" style="background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border-left: 4px solid #ff4757;">
+                        <div style="color: #ffb81c; margin-bottom: 10px;">⭐⭐⭐⭐⭐</div>
+                        <p style="font-style: italic; color: #555;">"Hạt tẩy tế bào chết cà phê thơm nức mũi, xài xong da mướt mịn như da em bé. Điểm cộng lớn là shop đóng gói bọc chống sốc cực kỳ cẩn thận."</p>
+                        <h4 style="margin-top: 15px; margin-bottom: 2px;">Khánh Linh</h4>
+                        <small style="color: #888;">🟢 Mua hàng Online</small>
+                    </div>
+
+                    <div class="review-card" style="background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border-left: 4px solid #ff4757;">
+                        <div style="color: #ffb81c; margin-bottom: 10px;">⭐⭐⭐⭐</div>
+                        <p style="font-style: italic; color: #555;">"Kem chống nắng kiềm dầu tốt, nâng tông nhẹ nhàng không bị trắng bệch. Đã mua lần thứ 2 tại shop và sẽ tiếp tục ủng hộ lâu dài."</p>
+                        <h4 style="margin-top: 15px; margin-bottom: 2px;">Thanh Hải</h4>
+                        <small style="color: #2ed573;">🏠 Mua tại cửa hàng</small>
+                    </div>
+                </div>
+            </section>
+        </section>
+        
+        <section id="account-section">
+            <h2 class="section-title">Khách Hàng Thân Thiết</h2>
+            <div class="account-container">
+                <div class="form-box">
+                    <h3>Đăng Nhập</h3>
+                    <div class="form-group">
+                        <label for="login-user">Tên đăng nhập hoặc Email:</label>
+                        <input type="text" id="login-user" placeholder="Nhập tên đăng nhập hoặc email...">
+                    </div>
+                    <div class="form-group">
+                        <label for="login-pass">Mật khẩu:</label>
+                        <input type="password" id="login-pass" placeholder="Nhập mật khẩu...">
+                    </div>
+                    <button class="submit-btn" id="btn-login">Đăng nhập</button>
+                </div>
+
+                <div class="form-box">
+                    <h3>Đăng Ký Thành Viên</h3>
+                    <form id="registerForm">
+                        <div class="form-group">
+                            <label for="reg-user">Tên tài khoản:</label>
+                            <input type="text" id="reg-user" required placeholder="Nhập tên tài khoản mong muốn...">
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-email">Địa chỉ Email:</label>
+                            <input type="email" id="reg-email" required placeholder="example@gmail.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Loại da của bạn:</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="skin-type" value="Dầu" checked> Da dầu</label>
+                                <label><input type="radio" name="skin-type" value="Khô"> Da khô</label>
+                                <label><input type="radio" name="skin-type" value="Nhạy cảm"> Nhạy cảm</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-city">Khu vực sinh sống:</label>
+                            <select id="reg-city">
+                                <option value="Hồ Chí Minh">TP. Hồ Chí Minh</option>
+                                <option value="Hà Nội">TP. Hà Nội</option>
+                                <option value="Vũng Tàu">Vũng Tàu</option>
+                                <option value="Đồng Nai">Đồng Nai</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-note">Yêu cầu đặc biệt / Tình trạng da:</label>
+                            <textarea id="reg-note" rows="3" placeholder="Nhập lưu ý hoặc tình trạng da chi tiết tại đây..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="agree" required>
+                                <label for="agree">Tôi đồng ý nhận thông tin khuyến mãi và mẹo chăm sóc da</label>
+                            </div>
+                        </div>
+                        <button type="submit" class="submit-btn">Đăng ký ngay</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="policy-section" class="policy-container">
+            <div class="policy-box">
+                <h3>🛡️ Chính Sách Bảo Hành & Đổi Trả</h3>
+                <ul>
+                    <li><strong>Đổi trả 100%:</strong> Hoàn tiền hoặc đổi sản phẩm mới trong vòng 7 ngày nếu da bị kích ứng.</li>
+                    <li><strong>Cam kết chính hãng:</strong> Đền bù gấp 10 lần giá trị đơn hàng nếu phát hiện hàng giả từ hệ thống.</li>
+                    <li><strong>Lỗi vận chuyển:</strong> Hỗ trợ đổi mới hoàn toàn miễn phí nếu sản phẩm bị vỡ hỏng do quá trình giao vận.</li>
+                </ul>
+            </div>
+            <div class="policy-box">
+                <h3>🤝 Trung Tâm Chăm Sóc Khách Hàng</h3>
+                <ul>
+                    <li><strong>Hotline hỗ trợ 24/7:</strong> <span style="color:var(--primary-color); font-weight:bold;">1900.6789</span> (Miễn phí).</li>
+                    <li><strong>Tư vấn da trực tuyến:</strong> Kết nối trực tiếp với chuyên gia da liễu từ 8:00 đến 22:00 hàng ngày.</li>
+                    <li><strong>Đặc quyền thành viên:</strong> Tích điểm 2% cho mọi đơn hàng, nhận quà sinh nhật bất ngờ.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-popup-container" class="cart-popup-overlay" style="display: none;">
+        <div class="cart-popup-content">
+            <span id="close-cart-popup" class="close-popup-btn">&times;</span>
+            
+            <div class="cart-summary">
+                <p>Số lượng: <strong id="modal-cart-count">0</strong> sản phẩm</p>
+                <p>Tổng tiền thanh toán: <span id="modal-cart-total">0 đ</span></p>
+            </div>
+
+            <div class="payment-methods">
+                <h4>Chọn phương thức thanh toán:</h4>
+                <div class="payment-options">
+                    <label><input type="radio" name="payment-group" value="cod" checked> 💵 COD (Giao hàng trả tiền)</label>
+                    <label><input type="radio" name="payment-group" value="bank"> 🏦 Chuyển khoản Ngân hàng</label>
+                    <label><input type="radio" name="payment-group" value="momo"> 🍑 Ví điện tử MoMo</label>
+                </div>
+                <div id="qr-container" style="display: none; text-align: center; margin-top: 15px; padding: 10px; background: #f9f9f9; border-radius: 8px;">
+                    <p id="qr-text" style="font-size: 13px; font-weight: bold; margin-bottom: 5px;"></p>
+                    <div id="qr-mock-img" style="font-size: 60px; margin: 10px 0;">📱 [QR CODE]</div>
+                    <p style="font-size: 12px; color: #666;">Sau khi chuyển khoản, vui lòng bấm "Xác Nhận Thanh Toán".</p>
+                </div>
+            </div>
+
+            <div class="checkout-actions" style="margin-top: 15px;">
+                <button class="btn-clear-cart" id="btn-clear">Xóa giỏ hàng</button>
+                <button class="btn-checkout" id="btn-checkout">Xác Nhận Thanh Toán</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p><strong>Bloom Cosmetics Shop</strong></p>
+        <p>Họ tên: Nguyễn Sơn Thúy Ngân | Lớp: CD25TKDH | Địa chỉ: 123 Đường ABC, TP. Vũng Tàu | SĐT: 0123.456.789</p>
+        <p>Website liên kết ngoài: <a href="https://tramhoa.com" target="_blank">tramhoa.com</a></p>
+    </footer>
+    
+    <div class="chatbot-wrapper">
+        <div id="chatbot-bubble" class="chatbot-bubble">
+            💬 Tư vấn da
+        </div>
+        <div id="chatbot-box" class="chatbot-box" style="display: none;">
+            <div class="chatbot-header">
+                <h4>🌸 Trợ Lý Bloom Cosmetics</h4>
+                <span id="close-chat-box">&times;</span>
+            </div>
+            <div class="chatbot-body" id="chatbot-body">
+                <div class="bot-msg">Xin chào! Mình có thể giúp gì cho làn da của bạn hôm nay? Hãy chọn câu hỏi bên dưới nhé:</div>
+            </div>
+            <div class="chatbot-options">
+                <button class="chat-opt-btn" data-reply="da-dau">Chăm sóc da dầu mụn?</button>
+                <button class="chat-opt-btn" data-reply="freeship">Điều kiện để được Free Ship?</button>
+                <button class="chat-opt-btn" data-reply="kich-ung">Chính sách khi da bị kích ứng?</button>
+                <button class="chat-opt-btn" data-reply="tu-van">Gặp trực tiếp chuyên viên?</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
